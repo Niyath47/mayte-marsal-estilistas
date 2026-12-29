@@ -1,0 +1,14 @@
+{
+  "name": "mayte-marsal-estilistas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Web del Salón de Belleza Mayte Marsal Estilistas en Albal (Valencia)",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
